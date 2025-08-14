@@ -49,7 +49,9 @@ class CompletePWCIntegration:
     
     def __init__(self):
         self.db_path = "arxiv_corpus.db"
-        self.deepseek_api_key = "sk-7d18c289d855425fb0ef8272e295e8d3"
+        self.deepseek_api_key = os.getenv("DEEPSEEK_API_KEY")
+        if not self.deepseek_api_key:
+            raise ValueError("DEEPSEEK_API_KEY environment variable is required")
         
         # Working external scrapers (from document)
         self.external_scrapers = [

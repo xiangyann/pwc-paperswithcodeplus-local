@@ -81,7 +81,7 @@ python pipeline/phase1_harvesting/arxiv_oai_bulk_harvester.py
 python pipeline/phase2_classification/smart_llm_classifier.py
 
 # Phase 3: SOTA Extraction  
-python pipeline/phase3_extraction/daily_sota_extractor.py
+python pipeline/phase3_extraction/tesseract_sota_extractor.py
 
 # Phase 4: Search Integration
 python pipeline/phase4_external/complete_pwc_integration.py

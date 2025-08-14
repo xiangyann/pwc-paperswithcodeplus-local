@@ -323,7 +323,9 @@ def classify_production_papers_smart(api_key: str, limit: int = 500):
 
 if __name__ == "__main__":
     # DeepSeek API key
-    API_KEY = "sk-7d18c289d855425fb0ef8272e295e8d3"
+    API_KEY = os.getenv("DEEPSEEK_API_KEY")
+    if not API_KEY:
+        raise ValueError("DEEPSEEK_API_KEY environment variable is required")
     
     print("🤖 SMART LLM-BASED PAPER CLASSIFICATION PIPELINE")
     print("="*60)
