@@ -14,7 +14,7 @@ PWC+ is a complete academic paper discovery and research platform that replicate
 - **Database Storage**: SQLite-based storage with optimized indexing
 
 ### Phase 2: LLM Classification  
-- **SetFit Training**: Custom classification model for AI/ML/CS domain identification
+- **DeepSeek LLM: Advanced AI-powered paper categorization
 - **DeepSeek Integration**: Advanced LLM-powered paper categorization
 - **Balanced Dataset**: Curated training data for optimal classification accuracy
 
@@ -78,7 +78,7 @@ Run individual pipeline phases:
 python pipeline/phase1_harvesting/arxiv_oai_bulk_harvester.py
 
 # Phase 2: Classification
-python pipeline/phase2_classification/balanced_setfit_trainer.py
+python pipeline/phase2_classification/smart_llm_classifier.py
 
 # Phase 3: SOTA Extraction  
 python pipeline/phase3_extraction/daily_sota_extractor.py
